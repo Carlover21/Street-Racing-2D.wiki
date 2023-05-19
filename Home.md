@@ -38,3 +38,4 @@ Tested with dereck in class
 3. Adding more cars for the game
 4. Adding more tracks for the game
 5. creating a day-night cycle with real weather effects
+6. Issues ith wiki page had to create a new repository 
